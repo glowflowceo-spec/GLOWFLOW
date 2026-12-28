@@ -1,0 +1,13 @@
+Copyright © 2023 Kil Hyung-jin
+Pretendard is a trademark of Kil Hyung-jin; Inter UI and Inter is a trademark of rsms; Source is a trademark of Adobe in the United States and/or other countries.
+Base glyphs from Inter by Rasmus Andersson; Hangeul glyphs from Noto Sans CJK(Source Han Sans) by Jang Soo-young and Kang Joo-yeon, Sandoll Communications; Kana glyphs from M PLUS 1p by Coji Morishita, UNDERFOREST DESIGN; Combined and redesigned to Pretendard by Kil Hyung-jin.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL
+https://scripts.sil.org/OFL
+
+gf-sans-1.woff and gf-sans-2.woff are modified versions of Pretendard Variable 1.309:
+the characters used on this website were kept, the weight range was limited to 400-800,
+and the family was renamed "GF Sans". They remain under the SIL Open Font License, Version 1.1.
+
+이 폴더의 글꼴은 프리텐다드(Pretendard Variable 1.309)에서 이 사이트에 쓰는 글자와 굵기만 남기고 이름을 바꾼 것입니다.
+사용 조건은 원본과 같은 SIL 오픈 폰트 라이선스 1.1입니다.
