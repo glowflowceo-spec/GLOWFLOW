@@ -119,8 +119,8 @@
         form.style.display = 'none';
         success.classList.add('is-on');
         var h = success.querySelector('h2');
-        if (h) { h.setAttribute('tabindex', '-1'); h.focus(); }
-        success.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        success.scrollIntoView({ behavior: 'instant', block: 'start' });      // 긴 양식 맨 아래에서 눌러도 접수 안내가 바로 보이게(움직임이 멈추는 환경 대비)
+        if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
       })
       .catch(function () {
         statusBox.className = 'form-status is-error';
