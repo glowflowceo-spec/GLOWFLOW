@@ -431,4 +431,6 @@
     });
   }, { threshold: .45 });
   seen.observe(lamp);
+  /* 장면이 화면 가운데에 있는 동안 ‘맨 위로’ 단추를 숨김(휴대폰에서 스위치 설명을 가림) */
+  new IntersectionObserver(function (es) { document.documentElement.classList.toggle('nm-inview', es[es.length - 1].isIntersecting); }, { rootMargin: '-35% 0px' }).observe(lamp);
 })();
